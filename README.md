@@ -6,12 +6,13 @@ Dein Akku wird zum Cartoon. Eine Android-App für Ladeanzeige, Widget und Akku-H
 
 ## Download
 
-**[CartoonAkku-2.7.apk herunterladen](../../releases/latest)**
+**[CartoonAkku-2.8.apk herunterladen](../../releases/latest)**
 
 Die Datei liegt unter „Releases“ rechts auf dieser Seite. Dort steht auch die Prüfsumme (SHA-256).
 
 ## Was die App kann
 
+- Läuft auf Handys und Tablets (seit 2.8 auch an Lenovo-Tablets angepasst, Vorschau im Querformat unverzerrt)
 - Eigene Statusleiste (seit 2.7): ersetzt wahlweise nur den Akku, die rechte Seite oder die ganze obere Leiste. Uhr, Datum, WLAN, Mobilfunk, Bluetooth, Ton, Wecker und optional die Benachrichtigungssymbole in einheitlicher Schrift und Farbe
 - Eigenes Akkusymbol in der Statusleiste, das über dem Original liegt und es verdeckt (seit 2.6, über eine Bedienungshilfe)
 - 6 Figuren: Blauvogel, Fuchs, Roboter, Katze, Pinguin, Schneemann
@@ -32,12 +33,12 @@ Die Datei liegt unter „Releases“ rechts auf dieser Seite. Dort steht auch di
 
 ### Akkusymbol über das Original legen
 
-Normale Einblendungen liegen bei Samsung unter der Statusleiste, das Original bliebe sichtbar. Deshalb nutzt Cartoon Akku dafür eine Bedienungshilfe:
+Normale Einblendungen liegen bei vielen Geräten (z. B. Samsung) unter der Statusleiste, das Original bliebe sichtbar. Deshalb nutzt Cartoon Akku dafür eine Bedienungshilfe:
 
 1. In der App „Symbol in der Statusleiste“ öffnen und „Bedienungshilfe einschalten“ antippen.
 2. Unter „Installierte Apps“ den Eintrag „Cartoon Akku: Symbol in der Statusleiste“ einschalten.
 3. Meldet Android „Eingeschränkte Einstellung“: App-Info von Cartoon Akku öffnen, oben rechts ⋮, „Eingeschränkte Einstellungen zulassen“, dann Schritt 2 wiederholen.
-4. Mit den Reglern Breite und Abstand vom rechten Rand so einstellen, dass das Symbol das Original abdeckt. Die Abdeckfarbe sollte zur Statusleiste passen.
+4. Mit den Reglern Breite und Abstand vom rechten Rand so einstellen, dass das Symbol das Original abdeckt. Die Abdeckfarbe sollte zur Statusleiste passen. Ist die Leiste durchsichtig (z. B. bei Lenovo-Tablets), sieht „Eigene Statusleiste“ besser aus.
 
 Die Bedienungshilfe zeichnet nur das Symbol. Sie liest keine Bildschirminhalte und keine Eingaben.
 
@@ -46,14 +47,14 @@ Die Bedienungshilfe zeichnet nur das Symbol. Sie liest keine Bildschirminhalte u
 Die App läuft komplett auf dem Handy. Sie hat keine Internetberechtigung, sammelt keine Daten und enthält keine Werbenetzwerke und kein Tracking.
 
 Benötigte Berechtigungen und wofür:
-- **Bedienungshilfe (optional):** zeichnet das Akkusymbol oder die eigene Statusleiste über der Samsung-Leiste, liest keine Bildschirminhalte
+- **Bedienungshilfe (optional):** zeichnet das Akkusymbol oder die eigene Statusleiste über der Statusleiste, liest keine Bildschirminhalte
 - **Benachrichtigungszugriff (optional):** nur für die kleinen App-Symbole in der eigenen Statusleiste, Texte werden nicht gelesen
 - **Netzwerkstatus:** zeigt WLAN und Mobilfunk in der eigenen Statusleiste an
 - **Über anderen Apps einblenden:** schwebende Anzeige, Ersatz-Symbol ohne Bedienungshilfe, Ladebildschirm
 - **Benachrichtigungen:** Akku-Hinweise und die Anzeige, dass die App aktiv ist
 - **Beim Start ausführen:** startet die Funktionen nach einem Neustart wieder
 - **Vibrieren:** optional bei Akku-Hinweisen
-- **Akku-Optimierung ausnehmen:** nur auf Wunsch, damit Samsung die App im Hintergrund nicht beendet
+- **Akku-Optimierung ausnehmen:** nur auf Wunsch, damit das System die App im Hintergrund nicht beendet
 - **Nutzungsdatenzugriff:** optional, nur für die automatische Pause in gewählten Apps
 
 ## Datenschutzerklärung
