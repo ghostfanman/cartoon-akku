@@ -6,12 +6,13 @@ Dein Akku wird zum Cartoon. Eine Android-App für Ladeanzeige, Widget und Akku-H
 
 ## Download
 
-**[CartoonAkku-2.6.apk herunterladen](../../releases/latest)**
+**[CartoonAkku-2.7.apk herunterladen](../../releases/latest)**
 
 Die Datei liegt unter „Releases“ rechts auf dieser Seite. Dort steht auch die Prüfsumme (SHA-256).
 
 ## Was die App kann
 
+- Eigene Statusleiste (seit 2.7): ersetzt wahlweise nur den Akku, die rechte Seite oder die ganze obere Leiste. Uhr, Datum, WLAN, Mobilfunk, Bluetooth, Ton, Wecker und optional die Benachrichtigungssymbole in einheitlicher Schrift und Farbe
 - Eigenes Akkusymbol in der Statusleiste, das über dem Original liegt und es verdeckt (seit 2.6, über eine Bedienungshilfe)
 - 6 Figuren: Blauvogel, Fuchs, Roboter, Katze, Pinguin, Schneemann
 - Eigene Bilder: Foto als Figur, als Hintergrund und als Statusleisten-Symbol, mit Zoom, Ausschnitt, Weichzeichner, Helligkeit, Kontrast und Sättigung
@@ -45,7 +46,9 @@ Die Bedienungshilfe zeichnet nur das Symbol. Sie liest keine Bildschirminhalte u
 Die App läuft komplett auf dem Handy. Sie hat keine Internetberechtigung, sammelt keine Daten und enthält keine Werbenetzwerke und kein Tracking.
 
 Benötigte Berechtigungen und wofür:
-- **Bedienungshilfe (optional):** zeichnet das Akkusymbol über der Statusleiste, liest keine Bildschirminhalte
+- **Bedienungshilfe (optional):** zeichnet das Akkusymbol oder die eigene Statusleiste über der Samsung-Leiste, liest keine Bildschirminhalte
+- **Benachrichtigungszugriff (optional):** nur für die kleinen App-Symbole in der eigenen Statusleiste, Texte werden nicht gelesen
+- **Netzwerkstatus:** zeigt WLAN und Mobilfunk in der eigenen Statusleiste an
 - **Über anderen Apps einblenden:** schwebende Anzeige, Ersatz-Symbol ohne Bedienungshilfe, Ladebildschirm
 - **Benachrichtigungen:** Akku-Hinweise und die Anzeige, dass die App aktiv ist
 - **Beim Start ausführen:** startet die Funktionen nach einem Neustart wieder
