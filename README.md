@@ -6,7 +6,7 @@ Dein Akku wird zum Cartoon. Eine Android-App für Ladeanzeige, Widget und Akku-H
 
 ## Download
 
-**[CartoonAkku-2.8.apk herunterladen](../../releases/latest)**
+**[CartoonAkku-2.9.apk herunterladen](../../releases/latest)**
 
 Die Datei liegt unter „Releases“ rechts auf dieser Seite. Dort steht auch die Prüfsumme (SHA-256).
 
@@ -21,7 +21,7 @@ Die Datei liegt unter „Releases“ rechts auf dieser Seite. Dort steht auch di
 - 5 Stile: Klassisch, Weihnachten, Neon, Halloween, Minimal
 - Vollbild-Ladeanzeige beim Einstecken, auch auf dem Sperrbildschirm
 - Hinweise bei niedrigem Akku, erreichtem Ladeziel und zu hoher Temperatur
-- Schwebende Anzeige, Widget für den Startbildschirm, Bildschirmschoner
+- Schwebende Anzeige, Widget für den Startbildschirm, Bildschirmschoner (die eigene Statusleiste blendet sich dabei aus)
 - Echte Akkuwerte: Prozent, Temperatur, Spannung, Ladestrom
 - Pause für Kamera- und Berechtigungsabfragen: per Schnelleinstellung, Benachrichtigung oder automatisch in gewählten Apps (z. B. Brave, Chrome)
 
