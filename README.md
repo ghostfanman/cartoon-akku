@@ -1,6 +1,6 @@
 # Cartoon Akku
 
-Dein Akku wird zum Cartoon. Eine Android-App von ghostfanman.
+Dein Akku wird zum Cartoon. Eine Android-App für Ladeanzeige, Widget und Akku-Hinweise.
 
 ![Cartoon Akku](bilder/vorschau.png)
 
@@ -44,4 +44,4 @@ Ausführlich: [DATENSCHUTZ.md](DATENSCHUTZ.md)
 
 ## Kontakt
 
-GitHub Issues
+Fragen und Fehler bitte als [Issue](../../issues) melden.
