@@ -1,6 +1,6 @@
 # Datenschutzerklärung für Cartoon Akku
 
-Stand: 21. November 2026
+Stand: 29. November 2026
 
 Anbieter der App: ghostfanman
 
@@ -12,7 +12,7 @@ Cartoon Akku erhebt, speichert und überträgt keine personenbezogenen Daten. Di
 
 Die App liest den Akkustand, den Ladezustand, die Temperatur, die Spannung und den Ladestrom über die Schnittstellen von Android aus. Diese Werte werden nur auf dem Gerät angezeigt und nicht gespeichert oder übertragen.
 
-Deine Einstellungen (Figur, Stil, Farben, Position der Anzeige, Hinweise) speichert die App lokal auf dem Gerät. Beim Deinstallieren der App werden sie gelöscht. Eine Sicherung über die Android-Datensicherung ist abgeschaltet.
+Deine Einstellungen (Figur, Stil, Farben, Position der Anzeige, Hinweise) und die Bilder, die du selbst auswählst, speichert die App lokal auf dem Gerät. Bilder wählst du über die Fotoauswahl von Android aus. Die App sieht nur das einzelne Bild, das du auswählst, und keinen anderen Inhalt deiner Galerie. Sie speichert davon eine verkleinerte Kopie in ihrem privaten Speicher. Beim Deinstallieren der App werden sie gelöscht. Eine Sicherung über die Android-Datensicherung ist abgeschaltet.
 
 ## Was die App nicht tut
 
@@ -23,7 +23,8 @@ Deine Einstellungen (Figur, Stil, Farben, Position der Anzeige, Hinweise) speich
 
 ## Berechtigungen
 
-- **Über anderen Apps einblenden:** für die schwebende Anzeige, das Statusleisten-Symbol und den Ladebildschirm beim Einstecken
+- **Bedienungshilfe (optional):** nur wenn du sie selbst in den Android-Einstellungen einschaltest. Sie dient ausschließlich dazu, das Akkusymbol über der Statusleiste zu zeichnen. Sie liest keine Bildschirminhalte, keine Texte und keine Eingaben (canRetrieveWindowContent ist ausgeschaltet) und wertet keine Ereignisse aus.
+- **Über anderen Apps einblenden:** für die schwebende Anzeige, das Statusleisten-Symbol ohne Bedienungshilfe und den Ladebildschirm beim Einstecken
 - **Benachrichtigungen:** für Akku-Hinweise und die Anzeige, dass die App im Hintergrund aktiv ist
 - **Dienst im Vordergrund:** damit die Anzeige und die Hinweise weiterlaufen, wenn die App geschlossen ist
 - **Beim Gerätestart ausführen:** startet diese Funktionen nach einem Neustart wieder, wenn du das eingestellt hast
@@ -33,7 +34,7 @@ Deine Einstellungen (Figur, Stil, Farben, Position der Anzeige, Hinweise) speich
 
 ## Links in der App
 
-Die App enthält einen Link zum TikTok-Kanal des Entwicklers. Er öffnet sich nur, wenn du ihn antippst, in der TikTok-App oder im Browser. Dort gelten die Datenschutzbestimmungen von TikTok.
+Die App enthält einen Link zu dieser Projektseite auf GitHub, auf der neue Versionen erscheinen. Er öffnet sich nur, wenn du ihn antippst, im Browser. Dort gelten die Datenschutzbestimmungen von GitHub.
 
 ## Kontakt
 

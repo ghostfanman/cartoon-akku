@@ -6,13 +6,16 @@ Dein Akku wird zum Cartoon. Eine Android-App für Ladeanzeige, Widget und Akku-H
 
 ## Download
 
-**[CartoonAkku-2.5.apk herunterladen](../../releases/latest)**
+**[CartoonAkku-2.6.apk herunterladen](../../releases/latest)**
 
 Die Datei liegt unter „Releases“ rechts auf dieser Seite. Dort steht auch die Prüfsumme (SHA-256).
 
 ## Was die App kann
 
+- Eigenes Akkusymbol in der Statusleiste, das über dem Original liegt und es verdeckt (seit 2.6, über eine Bedienungshilfe)
 - 6 Figuren: Blauvogel, Fuchs, Roboter, Katze, Pinguin, Schneemann
+- Eigene Bilder: Foto als Figur, als Hintergrund und als Statusleisten-Symbol, mit Zoom, Ausschnitt, Weichzeichner, Helligkeit, Kontrast und Sättigung
+- Erweiterte Optik: eigener Farbverlauf, Rahmen, Leuchten, fünf Schriften für die Prozentzahl, Farbe der Zahl und der Füllung, Figur vergrößern, verschieben, drehen und spiegeln
 - 5 Stile: Klassisch, Weihnachten, Neon, Halloween, Minimal
 - Vollbild-Ladeanzeige beim Einstecken, auch auf dem Sperrbildschirm
 - Hinweise bei niedrigem Akku, erreichtem Ladeziel und zu hoher Temperatur
@@ -26,12 +29,24 @@ Die Datei liegt unter „Releases“ rechts auf dieser Seite. Dort steht auch di
 2. Android fragt, ob der Browser Apps installieren darf. Für die Installation erlauben.
 3. Erscheint ein Hinweis von Google Play Protect: Die App ist noch nicht im Play Store, deshalb kennt Google sie nicht. Mit „Trotzdem installieren“ fortfahren.
 
+### Akkusymbol über das Original legen
+
+Normale Einblendungen liegen bei Samsung unter der Statusleiste, das Original bliebe sichtbar. Deshalb nutzt Cartoon Akku dafür eine Bedienungshilfe:
+
+1. In der App „Symbol in der Statusleiste“ öffnen und „Bedienungshilfe einschalten“ antippen.
+2. Unter „Installierte Apps“ den Eintrag „Cartoon Akku: Symbol in der Statusleiste“ einschalten.
+3. Meldet Android „Eingeschränkte Einstellung“: App-Info von Cartoon Akku öffnen, oben rechts ⋮, „Eingeschränkte Einstellungen zulassen“, dann Schritt 2 wiederholen.
+4. Mit den Reglern Breite und Abstand vom rechten Rand so einstellen, dass das Symbol das Original abdeckt. Die Abdeckfarbe sollte zur Statusleiste passen.
+
+Die Bedienungshilfe zeichnet nur das Symbol. Sie liest keine Bildschirminhalte und keine Eingaben.
+
 ## Datenschutz
 
 Die App läuft komplett auf dem Handy. Sie hat keine Internetberechtigung, sammelt keine Daten und enthält keine Werbenetzwerke und kein Tracking.
 
 Benötigte Berechtigungen und wofür:
-- **Über anderen Apps einblenden:** schwebende Anzeige, Statusleisten-Symbol, Ladebildschirm
+- **Bedienungshilfe (optional):** zeichnet das Akkusymbol über der Statusleiste, liest keine Bildschirminhalte
+- **Über anderen Apps einblenden:** schwebende Anzeige, Ersatz-Symbol ohne Bedienungshilfe, Ladebildschirm
 - **Benachrichtigungen:** Akku-Hinweise und die Anzeige, dass die App aktiv ist
 - **Beim Start ausführen:** startet die Funktionen nach einem Neustart wieder
 - **Vibrieren:** optional bei Akku-Hinweisen
